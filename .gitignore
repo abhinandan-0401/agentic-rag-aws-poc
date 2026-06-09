@@ -1,0 +1,15 @@
+# local config & state (contain the AWS account id / resource ids — never commit)
+config.sh
+state.json
+**/state.json
+.bedrock_agentcore.yaml
+.bedrock_agentcore/
+.dockerignore
+
+# python
+.venv/
+__pycache__/
+*.pyc
+
+# os
+.DS_Store
